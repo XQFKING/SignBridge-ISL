@@ -7,6 +7,14 @@ MCA in AI & Data Science portfolio project: on-device computer vision, isolated-
 
 *The image is the original design mockup, not a screenshot of the current running app.*
 
+## 23-second demo walkthrough
+
+[![SignBridge verified model test preview — click to watch the full video](docs/SignBridge-ISL-Demo-Preview.gif)](docs/SignBridge-ISL-Demo.mp4)
+
+[▶ Watch the full demo (MP4)](docs/SignBridge-ISL-Demo.mp4)
+
+The walkthrough shows the **actual held-out Hello and Thank you research clips and measured cloud-side classifier outputs**. The original app interface is shown as a design preview, not live phone footage. No personal camera recordings are included. Research clips: AI4Bharat INCLUDE (CC BY 4.0); see [asset notice](app/src/main/assets/notices/STARTER-ISL-NOTICE.txt).
+
 ## Features
 
 | Area | Advanced version |
