@@ -1,5 +1,7 @@
 # SignBridge ISL · Android Accessibility & Communication
 
+**[Interactive web lab](https://signbridge-isl-live-lab.orangehamster8.chatgpt.site)** — Browser-based port of the trained DTW matcher on held-out research landmark sequences. Not the native Android app, camera interpreter, or a continuous sign-language translator.
+
 **An Android-first, offline Indian Sign Language (ISL) communication research prototype.**  
 MCA in AI & Data Science portfolio project: on-device computer vision, isolated-sign recognition, speech, and human-confirmed messages.
 
