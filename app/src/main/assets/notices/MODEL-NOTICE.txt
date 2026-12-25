@@ -1,0 +1,5 @@
+Official MediaPipe Hand Landmarker model asset, version 1 (float16).
+Source: https://storage.googleapis.com/mediapipe-models/hand_landmarker/hand_landmarker/float16/1/hand_landmarker.task
+MediaPipe: https://github.com/google-ai-edge/mediapipe
+This asset detects hands; it has not been modified or trained for ISL by this project.
+Referenced model card: https://ai.google.dev/edge/mediapipe/solutions/vision/hand_landmarker

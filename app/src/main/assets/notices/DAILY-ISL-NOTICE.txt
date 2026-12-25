@@ -1,0 +1,18 @@
+Daily ISL templates are derived from the ISL-Connect dataset, published by the
+BSense lab. Paper: ISL-Connect: A Large-Scale Real-World Indian Sign Language
+Dataset Collected from Deaf Signers. https://arxiv.org/abs/2612.32802
+Official data card: https://huggingface.co/spaces/bsenselab/ISL-Connect-DataCard
+Landmarks: https://huggingface.co/datasets/bsenselab/ISL-Connect-landmarks
+License identified by the paper: Creative Commons Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
+Modifications: selected isolated signs; converted absent hand masks; sampled at
+10 Hz; normalized positions/scale/time; augmented mirror and aspect ratio
+variants. No raw ISL-Connect videos are bundled. These experimental templates
+are not a general ISL interpreter or clinically validated communication aid.
+Source-file provenance is supplied in docs/DAILY-ISL-PROVENANCE.json.
+
+Advanced pack: 14 additional isolated labels and a separate unfamiliar-sign
+reference set. Source: the same ISL-Connect landmarks (CC BY 4.0, paper cited above).
+83 selected labeled clips and 26 training-only reject-reference clips; mirrored
+and aspect-ratio adjusted, no source camera images bundled. See ADVANCED-ISL-
+PROVENANCE.json and REJECT-ISL-PROVENANCE.json.

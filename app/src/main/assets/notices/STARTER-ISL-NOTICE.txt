@@ -1,0 +1,21 @@
+The SignBridge starter templates are derived from the INCLUDE dataset:
+Advaith Sridhar, Rohith Gandhi Ganesan, Pratyush Kumar, Mitesh Khapra.
+INCLUDE: A Large Scale Dataset for Indian Sign Language Recognition (ACM MM 2020).
+https://doi.org/10.1145/3394171.3413528
+https://huggingface.co/datasets/ai4bharat/INCLUDE
+https://zenodo.org/records/4010759
+Original license: Creative Commons Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
+Re-encoded public clips obtained from:
+https://huggingface.co/datasets/vidit031/isl-isolated-40words
+Only original-label INCLUDE clips with CC BY 4.0 per-clip metadata were used.
+Modifications: extracted hand landmarks with MediaPipe, filtered poor tracking,
+normalized time and scale, augmented mirror and aspect ratio; no raw video bundled.
+These are experimental isolated signs, not a complete or certified ISL translator.
+
+Bundled video test reference: Hello, original MVI_0029.MOV from INCLUDE (held out).
+Re-encoded copy: https://huggingface.co/datasets/vidit031/isl-isolated-40words/resolve/main/hello/hello__INCLUDE__00566__MVI_0029.mp4
+CC BY 4.0, remuxed without audio. No user-captured videos are stored.
+Additional bundled video test: Thank you, original MVI_9987.MOV held out.
+https://huggingface.co/datasets/vidit031/isl-isolated-40words/resolve/main/thank_you/thank_you__INCLUDE__00628__MVI_9987.mp4
+CC BY 4.0; cropped around the signer, resized and encoded without audio.

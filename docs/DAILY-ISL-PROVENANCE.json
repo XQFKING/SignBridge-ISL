@@ -1,0 +1,306 @@
+{
+  "Bathroom": [
+    {
+      "signer": "001",
+      "path": "user001/Bathroom__session134__clip010.h5"
+    },
+    {
+      "signer": "002",
+      "path": "user002/Bathroom__session71__clip022.h5"
+    },
+    {
+      "signer": "004",
+      "path": "user004/Bathroom__session58__clip028.h5"
+    },
+    {
+      "signer": "006",
+      "path": "user006/Bathroom__session137__clip011.h5"
+    },
+    {
+      "signer": "010",
+      "path": "user010/Bathroom__session117__clip008.h5"
+    },
+    {
+      "signer": "011",
+      "path": "user011/Bathroom__session247__clip013.h5"
+    }
+  ],
+  "Family": [
+    {
+      "signer": "002",
+      "path": "user002/Family__session132__clip014.h5"
+    },
+    {
+      "signer": "004",
+      "path": "user004/Family__session79__clip013.h5"
+    },
+    {
+      "signer": "006",
+      "path": "user006/Family__session396__clip021.h5"
+    },
+    {
+      "signer": "010",
+      "path": "user010/Family__session114__clip011.h5"
+    },
+    {
+      "signer": "011",
+      "path": "user011/Family__session257__clip003.h5"
+    }
+  ],
+  "Food": [
+    {
+      "signer": "001",
+      "path": "user001/Food__session108__clip023.h5"
+    },
+    {
+      "signer": "002",
+      "path": "user002/Food__session31__clip005.h5"
+    },
+    {
+      "signer": "004",
+      "path": "user004/Food__session121__clip025.h5"
+    },
+    {
+      "signer": "006",
+      "path": "user006/Food__session185__clip031.h5"
+    },
+    {
+      "signer": "010",
+      "path": "user010/Food__session11__clip009.h5"
+    },
+    {
+      "signer": "011",
+      "path": "user011/Food__session70__clip026.h5"
+    }
+  ],
+  "Friend": [
+    {
+      "signer": "001",
+      "path": "user001/Friend__session147__clip018.h5"
+    },
+    {
+      "signer": "002",
+      "path": "user002/Friend__session162__clip025.h5"
+    },
+    {
+      "signer": "004",
+      "path": "user004/Friend__session10__clip007.h5"
+    },
+    {
+      "signer": "006",
+      "path": "user006/Friend__session184__clip024.h5"
+    },
+    {
+      "signer": "010",
+      "path": "user010/Friend__session292__clip008.h5"
+    },
+    {
+      "signer": "011",
+      "path": "user011/Friend__session265__clip001.h5"
+    }
+  ],
+  "Go": [
+    {
+      "signer": "001",
+      "path": "user001/Go__session152__clip000.h5"
+    },
+    {
+      "signer": "002",
+      "path": "user002/Go__session48__clip012.h5"
+    },
+    {
+      "signer": "004",
+      "path": "user004/Go__session10__clip020.h5"
+    },
+    {
+      "signer": "006",
+      "path": "user006/Go__session120__clip000.h5"
+    },
+    {
+      "signer": "010",
+      "path": "user010/Go__session115__clip027.h5"
+    },
+    {
+      "signer": "011",
+      "path": "user011/Go__session345__clip003.h5"
+    }
+  ],
+  "Good morning": [
+    {
+      "signer": "001",
+      "path": "user001/Goodmorning__session90__clip028.h5"
+    },
+    {
+      "signer": "002",
+      "path": "user002/Goodmorning__session111__clip008.h5"
+    },
+    {
+      "signer": "004",
+      "path": "user004/Goodmorning__session10__clip026.h5"
+    },
+    {
+      "signer": "006",
+      "path": "user006/Goodmorning__session366__clip007.h5"
+    },
+    {
+      "signer": "010",
+      "path": "user010/Goodmorning__session246__clip031.h5"
+    },
+    {
+      "signer": "011",
+      "path": "user011/Goodmorning__session185__clip004.h5"
+    }
+  ],
+  "Medicine": [
+    {
+      "signer": "001",
+      "path": "user001/Medicine__session211__clip000.h5"
+    },
+    {
+      "signer": "002",
+      "path": "user002/Medicine__session163__clip005.h5"
+    },
+    {
+      "signer": "004",
+      "path": "user004/Medicine__session13__clip018.h5"
+    },
+    {
+      "signer": "006",
+      "path": "user006/Medicine__session170__clip021.h5"
+    },
+    {
+      "signer": "010",
+      "path": "user010/Medicine__session112__clip015.h5"
+    },
+    {
+      "signer": "011",
+      "path": "user011/Medicine__session313__clip004.h5"
+    }
+  ],
+  "Pain": [
+    {
+      "signer": "001",
+      "path": "user001/Pain__session115__clip013.h5"
+    },
+    {
+      "signer": "002",
+      "path": "user002/Pain__session121__clip018.h5"
+    },
+    {
+      "signer": "004",
+      "path": "user004/Pain__session93__clip014.h5"
+    },
+    {
+      "signer": "006",
+      "path": "user006/Pain__session428__clip019.h5"
+    },
+    {
+      "signer": "010",
+      "path": "user010/Pain__session205__clip008.h5"
+    },
+    {
+      "signer": "011",
+      "path": "user011/Pain__session610__clip007.h5"
+    }
+  ],
+  "Please": [
+    {
+      "signer": "001",
+      "path": "user001/Please__session243__clip013.h5"
+    },
+    {
+      "signer": "002",
+      "path": "user002/Please__session141__clip030.h5"
+    },
+    {
+      "signer": "004",
+      "path": "user004/Please__session150__clip008.h5"
+    },
+    {
+      "signer": "006",
+      "path": "user006/Please__session211__clip008.h5"
+    },
+    {
+      "signer": "010",
+      "path": "user010/Please__session232__clip032.h5"
+    },
+    {
+      "signer": "011",
+      "path": "user011/Please__session135__clip022.h5"
+    }
+  ],
+  "Tomorrow": [
+    {
+      "signer": "001",
+      "path": "user001/Tomorrow__session209__clip021.h5"
+    },
+    {
+      "signer": "002",
+      "path": "user002/Tomorrow__session196__clip001.h5"
+    },
+    {
+      "signer": "004",
+      "path": "user004/Tomorrow__session104__clip011.h5"
+    },
+    {
+      "signer": "006",
+      "path": "user006/Tomorrow__session69__clip018.h5"
+    },
+    {
+      "signer": "010",
+      "path": "user010/Tomorrow__session262__clip000.h5"
+    },
+    {
+      "signer": "011",
+      "path": "user011/Tomorrow__session119__clip016.h5"
+    }
+  ],
+  "Water": [
+    {
+      "signer": "001",
+      "path": "user001/Water__session169__clip025.h5"
+    },
+    {
+      "signer": "002",
+      "path": "user002/Water__session105__clip027.h5"
+    },
+    {
+      "signer": "004",
+      "path": "user004/Water__session178__clip004.h5"
+    },
+    {
+      "signer": "006",
+      "path": "user006/Water__session203__clip013.h5"
+    },
+    {
+      "signer": "010",
+      "path": "user010/Water__session271__clip010.h5"
+    },
+    {
+      "signer": "011",
+      "path": "user011/Water__session230__clip001.h5"
+    }
+  ],
+  "What": [
+    {
+      "signer": "001",
+      "path": "user001/What__session105__clip016.h5"
+    },
+    {
+      "signer": "002",
+      "path": "user002/What__session107__clip017.h5"
+    },
+    {
+      "signer": "006",
+      "path": "user006/What__session203__clip024.h5"
+    },
+    {
+      "signer": "010",
+      "path": "user010/What__session24__clip004.h5"
+    },
+    {
+      "signer": "011",
+      "path": "user011/What__session418__clip005.h5"
+    }
+  ]
+}

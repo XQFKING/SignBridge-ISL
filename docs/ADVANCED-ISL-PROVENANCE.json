@@ -1,0 +1,445 @@
+{
+  "Book": [
+    {
+      "signer": "001",
+      "path": "user001/Book__session144__clip021.h5",
+      "sha256": "33ed61b7ceb67e0392f2a7595af2e2cf4556739f8ffdbe6564e83dcc4b5c915a"
+    },
+    {
+      "signer": "002",
+      "path": "user002/Book__session164__clip034.h5",
+      "sha256": "4bc2af63889f595161efb6268adb72ab99a2dd36a904243914ee6f0f371d1372"
+    },
+    {
+      "signer": "004",
+      "path": "user004/Book__session140__clip024.h5",
+      "sha256": "6ea67971a01418055042efeadc7df19e5bbc0d58be2d1b8a21c0cd58ddc43f51"
+    },
+    {
+      "signer": "006",
+      "path": "user006/Book__session29__clip001.h5",
+      "sha256": "fbbde74691cbb13e9064bc839bf69c011288655a9c1153156330c26165ede15a"
+    },
+    {
+      "signer": "010",
+      "path": "user010/Book__session142__clip006.h5",
+      "sha256": "b77a3b65279e56be8518300762b818c84d6b2806d593e7788535d63c4698888c"
+    },
+    {
+      "signer": "011",
+      "path": "user011/Book__session195__clip017.h5",
+      "sha256": "7827f956a4de29f300a42158150088a64db06b349f991fdb288db268935a56b8"
+    }
+  ],
+  "Car": [
+    {
+      "signer": "001",
+      "path": "user001/Car__session187__clip001.h5",
+      "sha256": "d8e48442233bcb1260735e46923a480528a96f50978d433bde07bdf543c3ef4d"
+    },
+    {
+      "signer": "002",
+      "path": "user002/Car__session83__clip003.h5",
+      "sha256": "ffcdc3a805151ff618e89db59008a2a4a1edca8762b5a182fedd0c632e7daaac"
+    },
+    {
+      "signer": "004",
+      "path": "user004/Car__session154__clip002.h5",
+      "sha256": "ea9aead2407895d4b11feacc5984e0bb9bfae63bd9d66d21d1ec4fe6ca0ac790"
+    },
+    {
+      "signer": "006",
+      "path": "user006/Car__session202__clip001.h5",
+      "sha256": "d569d7d2512f54f8d10b99fcd9148c811cf5725faab94d5a8608a76987d8935e"
+    },
+    {
+      "signer": "010",
+      "path": "user010/Car__session233__clip007.h5",
+      "sha256": "da9e9b919bec6451968d15d03b3522a6ff886dbb634b42be908759fe174a7309"
+    },
+    {
+      "signer": "011",
+      "path": "user011/Car__session307__clip013.h5",
+      "sha256": "502698ebc1ba9e8810d829fa75b6d4de5b1276f909a0aca65fa76152643ea515"
+    }
+  ],
+  "Cold": [
+    {
+      "signer": "001",
+      "path": "user001/Cold__session115__clip014.h5",
+      "sha256": "9db90946bcb1d009d6f43ad9c5fc4454a9022060a3f54b220c1b8c8024174a46"
+    },
+    {
+      "signer": "002",
+      "path": "user002/Cold__session111__clip016.h5",
+      "sha256": "3d4ea8eaecc1ce910f852b4d2c83f2aa01f889d1f1c8ca8e56a18651f5a299ae"
+    },
+    {
+      "signer": "004",
+      "path": "user004/Cold__session139__clip010.h5",
+      "sha256": "33205f81a5d17d0be9d63ba58f13adcbe28494ef2932297404407fa632a9b7f0"
+    },
+    {
+      "signer": "006",
+      "path": "user006/Cold__session211__clip010.h5",
+      "sha256": "2ec23a9b060e1dcfacfcae318df8b1886524667f5a59170d78e55f05c60a288e"
+    },
+    {
+      "signer": "010",
+      "path": "user010/Cold__session32__clip039.h5",
+      "sha256": "481f5f0233d045081fc829eb4561c1c87704e85cb6672f0a23ec57610748765c"
+    },
+    {
+      "signer": "011",
+      "path": "user011/Cold__session260__clip015.h5",
+      "sha256": "f7d600f52a01cfd6e4164854d336b9a1919d749ab7c540a931dd24e0d80c70e9"
+    }
+  ],
+  "Doctor": [
+    {
+      "signer": "001",
+      "path": "user001/Doctor__session222__clip017.h5",
+      "sha256": "921229c6d32460e2787d946f63a6effa8b693d87f76dd52152b4431d2da328d2"
+    },
+    {
+      "signer": "002",
+      "path": "user002/Doctor__session137__clip012.h5",
+      "sha256": "1a58a7cd218de37cb0b2c9fbb876ec4a12b2f32042ca93a0aec7c243932b4593"
+    },
+    {
+      "signer": "004",
+      "path": "user004/Doctor__session145__clip018.h5",
+      "sha256": "21ed8b5e28388b5cd8662cdd454b6c002bb4e0812369ad68e3c78384b94884a0"
+    },
+    {
+      "signer": "006",
+      "path": "user006/Doctor__session59__clip003.h5",
+      "sha256": "bc79f1eab5c3124ebb6bf21a2079a06f24367847b2e0038d71b74998b2eef13c"
+    },
+    {
+      "signer": "010",
+      "path": "user010/Doctor__session82__clip003.h5",
+      "sha256": "6b62fdecf233a3d4d66242a071bc27dc4c2a1ed2e74102aeb367596594a20018"
+    },
+    {
+      "signer": "011",
+      "path": "user011/Doctor__session712__clip003.h5",
+      "sha256": "54d96b150c1ae207f797ce933a423fb1fd54c01683a6b27e9a176d89b4dc864c"
+    }
+  ],
+  "Good": [
+    {
+      "signer": "001",
+      "path": "user001/Good__session48__clip008.h5",
+      "sha256": "96dfb163bb1568692dd8e5cb5135bf216678dbc82d289eb48cbd7521f250da35"
+    },
+    {
+      "signer": "002",
+      "path": "user002/Good__session131__clip015.h5",
+      "sha256": "c73e454d05b13e7aee7a4802d192690417f74bfeee7a7dfbaf24cf1d2be0d671"
+    },
+    {
+      "signer": "004",
+      "path": "user004/Good__session83__clip013.h5",
+      "sha256": "b420e331f197dc4384ac5c44ecbcac5d568b314499bd41bf943e9e006b89bf58"
+    },
+    {
+      "signer": "006",
+      "path": "user006/Good__session232__clip024.h5",
+      "sha256": "6491a3c2eea9e4c2ebcf1be661e541d57ead781be086001eceabe8a3047a0af4"
+    },
+    {
+      "signer": "010",
+      "path": "user010/Good__session329__clip002.h5",
+      "sha256": "6d3f30c6d1cf8e18bcb0dd9a7a9450a0ebd4a3b3585c6cb1756506dd338b63e5"
+    },
+    {
+      "signer": "011",
+      "path": "user011/Good__session366__clip004.h5",
+      "sha256": "24c8d5701ce6200aaf0af32eb865494eb4fc55a6822e8b89ae3d3fd75c106617"
+    }
+  ],
+  "Good afternoon": [
+    {
+      "signer": "001",
+      "path": "user001/Goodafternoon__session241__clip020.h5",
+      "sha256": "fed19345c70ed5c48fcadef2447411c5d74f1487975fb93627b32c2ff4b59649"
+    },
+    {
+      "signer": "002",
+      "path": "user002/Goodafternoon__session26__clip010.h5",
+      "sha256": "d6d6fecf9840c9c302f6e89b64c1e3b3ff3abaa2cc09980a846bd123708b3dc5"
+    },
+    {
+      "signer": "004",
+      "path": "user004/Goodafternoon__session10__clip024.h5",
+      "sha256": "80788511f5c06f5bf4ed37e44f6a1ceb887981d3968d54e13439b5de2bd158d3"
+    },
+    {
+      "signer": "006",
+      "path": "user006/Goodafternoon__session176__clip005.h5",
+      "sha256": "2132af16fc69a7dae7abf48e6a6be6e5e6152ed24f0e0b61f4e2f1afe84e505f"
+    },
+    {
+      "signer": "010",
+      "path": "user010/Goodafternoon__session288__clip024.h5",
+      "sha256": "7bbe9773b4bcd4e045fba4834c3b0c0587f7a38e10b558025686192874f0c816"
+    },
+    {
+      "signer": "011",
+      "path": "user011/Goodafternoon__session787__clip012.h5",
+      "sha256": "7b40fd0426e0244cbd888446a35bf5c7828f979d849ab541d9f6402cfc91f8aa"
+    }
+  ],
+  "Help": [
+    {
+      "signer": "001",
+      "path": "user001/Help__session11__clip002.h5",
+      "sha256": "19c90908e2cc3c3d92ba95aab95650a8c8fe62b5f73578bb180eeb1adaa542c8"
+    },
+    {
+      "signer": "002",
+      "path": "user002/Help__session66__clip013.h5",
+      "sha256": "a884db66c78d46760d1962a7ff13f99b780aaa8a67e8202182522b427194e876"
+    },
+    {
+      "signer": "004",
+      "path": "user004/Help__session105__clip013.h5",
+      "sha256": "eb42b6025b040e820cde8e42d8037be31eb8befad4c3b128feed60638004d898"
+    },
+    {
+      "signer": "006",
+      "path": "user006/Help__session198__clip021.h5",
+      "sha256": "3cfc276cc2fe5da0b2b7f988f387c15756de7495180c1d5b2204f0580e4110e1"
+    },
+    {
+      "signer": "010",
+      "path": "user010/Help__session284__clip010.h5",
+      "sha256": "131e89ba6a88b19fb41f53de8094ef83de2ff6fa7175734a822b60d33cda04cb"
+    },
+    {
+      "signer": "011",
+      "path": "user011/Help__session224__clip004.h5",
+      "sha256": "263c93f51aa7d7f4a77b5c3afc7499a4619365d7c1590d672a3b6512fe1a3b63"
+    }
+  ],
+  "House": [
+    {
+      "signer": "001",
+      "path": "user001/House__session208__clip018.h5",
+      "sha256": "c861c5d9104c298a966834ee45902f650dc1ca56e9ce60438f9db509ad185b41"
+    },
+    {
+      "signer": "002",
+      "path": "user002/House__session131__clip030.h5",
+      "sha256": "435efb7253be88f44f9b7c7a10b5772c35881d2bb3c5bf8919a49a21faddfff2"
+    },
+    {
+      "signer": "004",
+      "path": "user004/House__session173__clip012.h5",
+      "sha256": "0d59a9702237dcbc83c288e5598bc76a7c30ca825e03d85d6bf466e8d89bef51"
+    },
+    {
+      "signer": "006",
+      "path": "user006/House__session239__clip013.h5",
+      "sha256": "8f6acbe7a248adadab45d2bc6dbe9c34709dd35126b8791f651d58dbb19e5485"
+    },
+    {
+      "signer": "010",
+      "path": "user010/House__session119__clip009.h5",
+      "sha256": "29682773f4394bf48b0ab8f5526fd532cd2359d411de1c1a9c38b0ab23dca140"
+    },
+    {
+      "signer": "011",
+      "path": "user011/House__session284__clip004.h5",
+      "sha256": "a06e59110779d0657b92deffb02e73657e67143b3e6a3f424d8a88547211c3f5"
+    }
+  ],
+  "Lunch": [
+    {
+      "signer": "001",
+      "path": "user001/Lunch__session102__clip029.h5",
+      "sha256": "6a6159ca4ed6f9ca72a3d7380af676732912c98dd07b36d31a0ec604fa8c5eab"
+    },
+    {
+      "signer": "002",
+      "path": "user002/Lunch__session140__clip016.h5",
+      "sha256": "670124ab8f32838df2b485db6321420c6a5264df37917386905b456a8f372cff"
+    },
+    {
+      "signer": "004",
+      "path": "user004/Lunch__session79__clip024.h5",
+      "sha256": "67499f5a74a6989440758f3a6cfb602110a9c89528e276af4fcd2cbdd788a524"
+    },
+    {
+      "signer": "006",
+      "path": "user006/Lunch__session176__clip016.h5",
+      "sha256": "9b1b583bcaf55ed55c7be3a55f2409354ba6102a8d564efd66ac476ac7f0e51e"
+    },
+    {
+      "signer": "010",
+      "path": "user010/Lunch__session289__clip006.h5",
+      "sha256": "9d5c4dcc42c7719d50591b39b3188abba020b0c9b2a23fe87cdaabd17b7fd051"
+    },
+    {
+      "signer": "011",
+      "path": "user011/Lunch__session664__clip001.h5",
+      "sha256": "08156aeba022b2816e69d96001b1548fb9c5c6bf0844993435e83e9073c6a0d0"
+    }
+  ],
+  "Tea": [
+    {
+      "signer": "001",
+      "path": "user001/Tea__session108__clip011.h5",
+      "sha256": "01bf60dc2878e2f231a86e111bc4627bafefc239defce92ab677bd699934d744"
+    },
+    {
+      "signer": "002",
+      "path": "user002/Tea__session46__clip004.h5",
+      "sha256": "1f1481cb6579109a11f98a06b486759801f0fe464dc804c5d6f8e76f859e5e29"
+    },
+    {
+      "signer": "004",
+      "path": "user004/Tea__session173__clip000.h5",
+      "sha256": "041abc7287efa42cc7507c0fcc518e6c223c8be0c8cca96fd59fb9287a43054b"
+    },
+    {
+      "signer": "006",
+      "path": "user006/Tea__session262__clip007.h5",
+      "sha256": "9dac93ae7601bd6d599c191833cf9cd8dac74b049d931991af4971bc073e6e78"
+    },
+    {
+      "signer": "010",
+      "path": "user010/Tea__session292__clip018.h5",
+      "sha256": "b8f4ec6c8df2fbfbadad037141c98b959dff199bec441604b6b5185cbb5b055d"
+    },
+    {
+      "signer": "011",
+      "path": "user011/Tea__session594__clip005.h5",
+      "sha256": "e2bb36d143401afaef6a42767446be3efb33e27c5a8c9a1740f781512aa3a016"
+    }
+  ],
+  "Thirsty": [
+    {
+      "signer": "001",
+      "path": "user001/Thirsty__session145__clip005.h5",
+      "sha256": "2b5035d61234071a42a2ae5a44737128e64e0c4f240ae5ca6e0d3c9319e9d246"
+    },
+    {
+      "signer": "002",
+      "path": "user002/Thirsty__session25__clip010.h5",
+      "sha256": "c27ec43357df936a3d63bef93d1c8504182d8a772b45523c82319bacdd8c822f"
+    },
+    {
+      "signer": "004",
+      "path": "user004/Thirsty__session142__clip021.h5",
+      "sha256": "5b2ba6e031678bb6aa394c66b51334edf3a14fbf9771d6cd5109bddcecc35f35"
+    },
+    {
+      "signer": "006",
+      "path": "user006/Thirsty__session234__clip010.h5",
+      "sha256": "11c0d8f0b32bd66e95feb184a4904fdba866094af87eab31ad62fabc8760b147"
+    },
+    {
+      "signer": "010",
+      "path": "user010/Thirsty__session204__clip002.h5",
+      "sha256": "dda2c243f9e27e09d94a78cbe78e5febf6201068232f4b6192888edb9a5a2242"
+    },
+    {
+      "signer": "011",
+      "path": "user011/Thirsty__session703__clip013.h5",
+      "sha256": "d5cd78c6c94c11c2e5a7a77f6f3856afeb8f2189edca8755075fc5146c43c112"
+    }
+  ],
+  "Today": [
+    {
+      "signer": "001",
+      "path": "user001/Today__session155__clip007.h5",
+      "sha256": "9aeb7ce1818b19e56aa712d57c7055fb78f6d19c5b3bbead4f2941e574259687"
+    },
+    {
+      "signer": "002",
+      "path": "user002/Today__session203__clip021.h5",
+      "sha256": "6bfe07554aa2729f1b272d0eb2b7001f2a6d8d80124dc142166be561c2f59bc2"
+    },
+    {
+      "signer": "004",
+      "path": "user004/Today__session167__clip021.h5",
+      "sha256": "3d8301a89254e2e3bcef3a69529883ee1beedae92865ad88b6684befa42fe1ab"
+    },
+    {
+      "signer": "006",
+      "path": "user006/Today__session175__clip007.h5",
+      "sha256": "e3977af9cc28eaec19f7113e767a369b350ca634ab764ac1a47b0d72eba361a2"
+    },
+    {
+      "signer": "010",
+      "path": "user010/Today__session173__clip034.h5",
+      "sha256": "68ef297ac35e0ae0bcefb824562b7c79973d1df02058e1a5e8f227e975839295"
+    },
+    {
+      "signer": "011",
+      "path": "user011/Today__session354__clip003.h5",
+      "sha256": "51f9a902ad2aad1a36599b95b1162c2de8654fad82ed7ac29da829746469ad05"
+    }
+  ],
+  "Work": [
+    {
+      "signer": "001",
+      "path": "user001/Work__session192__clip017.h5",
+      "sha256": "ffbf94a658b2e2eb0d55dbace06a95d076aecb2ecb304da09b7a304dcf3eda7d"
+    },
+    {
+      "signer": "002",
+      "path": "user002/Work__session176__clip007.h5",
+      "sha256": "47344074b9148902357a95376e9905f5afd2cf5deeaf0d0a2adc9a9668ac64db"
+    },
+    {
+      "signer": "004",
+      "path": "user004/Work__session124__clip015.h5",
+      "sha256": "ddef398f3ae1a3f752b7591a18735830f593aa964c460a2a1060fcc273f4b09f"
+    },
+    {
+      "signer": "006",
+      "path": "user006/Work__session200__clip005.h5",
+      "sha256": "149bf87687696ac376c2168e427fce92d08e0f9df72ac2b7f6d70c78d287c110"
+    },
+    {
+      "signer": "010",
+      "path": "user010/Work__session241__clip001.h5",
+      "sha256": "85c98acb9db1a9cf03b17f01fcbd5cac280e2476780eb2432e47f5e96e975357"
+    },
+    {
+      "signer": "011",
+      "path": "user011/Work__session220__clip014.h5",
+      "sha256": "3b89df854c5290066b99155c6f02948d1bd8f2fbb8942f359b33e6f52def93db"
+    }
+  ],
+  "Yes": [
+    {
+      "signer": "001",
+      "path": "user001/Yes__session46__clip004.h5",
+      "sha256": "7ff60bff3054e9176c9a151ded47dd90c8735ad1637358dcf54c084bec555860"
+    },
+    {
+      "signer": "002",
+      "path": "user002/Yes__session140__clip009.h5",
+      "sha256": "11a85b651cedff338f25e9db155119f1d0a7eaa418f9fb9e973ad2992ac2d20b"
+    },
+    {
+      "signer": "004",
+      "path": "user004/Yes__session66__clip013.h5",
+      "sha256": "8f316fea94168ee6f406a5435a28edcbc921c034b0a83115469c87ce07ddbf95"
+    },
+    {
+      "signer": "006",
+      "path": "user006/Yes__session112__clip005.h5",
+      "sha256": "875cb6e74a3e043e0c1a39b3552bb16c80da7add807d9202c4e553075af7a621"
+    },
+    {
+      "signer": "010",
+      "path": "user010/Yes__session361__clip010.h5",
+      "sha256": "fd0404bbbdc29374aa53b111fbac671b617f0ef4680603f2c07cc57a9c903c8e"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+.gradle/
+.idea/
+local.properties
+**/build/
+*.apk
+*.jks
+*.keystore
+
+# Local test artifacts
+test-output/
+*.log
+.DS_Store

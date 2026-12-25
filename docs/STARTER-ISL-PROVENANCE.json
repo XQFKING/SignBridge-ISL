@@ -1,0 +1,210 @@
+{
+  "School": [
+    {
+      "video_path": "school/school__INCLUDE__00486__MVI_3290.mp4",
+      "original_filename": "MVI_3290.MOV",
+      "sha256": "6910baf201b551a3600e1070bd171eb645fc1a4e6065ab2a62ef18bf49f8d2b1",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "video_path": "school/school__INCLUDE__00487__MVI_3291.mp4",
+      "original_filename": "MVI_3291.MOV",
+      "sha256": "66978e2e5262028a4667525e22a21c39e9dcef61dc5f1cb9166781773fd671d2",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "video_path": "school/school__INCLUDE__00489__MVI_3293.mp4",
+      "original_filename": "MVI_3293.MOV",
+      "sha256": "3cb12a5c58db3e5c4712194e621702cfa185a190baeca3a4125afe7b90ce00e9",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "video_path": "school/school__INCLUDE__00494__MVI_3456.mp4",
+      "original_filename": "MVI_3456.MOV",
+      "sha256": "6e2be8863009046c3106bc4ac8aaad19a0314b5cdfffeb0f4d25d596b70a98ff",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "video_path": "school/school__INCLUDE__00496__MVI_3458.mp4",
+      "original_filename": "MVI_3458.MOV",
+      "sha256": "56455ad67af774ea51257d1024e61bbd3ba19d073496da0cedb27ba032733b7f",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "video_path": "school/school__INCLUDE__00497__MVI_3459.mp4",
+      "original_filename": "MVI_3459.MOV",
+      "sha256": "7aa382617343e2420b977febc4374e86a89817c82996fd366a8d38eb2a8786b4",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "video_path": "school/school__INCLUDE__00502__MVI_3614.mp4",
+      "original_filename": "MVI_3614.MOV",
+      "sha256": "5f12a24fc5571f541cfbaa8950df771057368e2749d5a8bd0a83bdbc8c0e360c",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "video_path": "school/school__INCLUDE__00505__MVI_3617.mp4",
+      "original_filename": "MVI_3617.MOV",
+      "sha256": "9ab21e2bf71096acd388fafc07c2b93029416f53e242e28e34e4ac1477f03a63",
+      "license": "CC-BY-4.0"
+    }
+  ],
+  "Hospital": [
+    {
+      "video_path": "hospital/hospital__INCLUDE__00506__MVI_3315.mp4",
+      "original_filename": "MVI_3315.MOV",
+      "sha256": "40efe784ab77255d6bb0518c1f51cb67c808fa1c3c182ccaedfa7d035608653b",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "video_path": "hospital/hospital__INCLUDE__00507__MVI_3316.mp4",
+      "original_filename": "MVI_3316.MOV",
+      "sha256": "e641076d58ac04f6e23f2f74155d81d779e86a301d66c62e81734a9a163eb435",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "video_path": "hospital/hospital__INCLUDE__00508__MVI_3317.mp4",
+      "original_filename": "MVI_3317.MOV",
+      "sha256": "dfbed750a714460079ba925b6293aeb6300b69ee2f81d7aaa5a94fe72ec228ff",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "video_path": "hospital/hospital__INCLUDE__00509__MVI_3318.mp4",
+      "original_filename": "MVI_3318.MOV",
+      "sha256": "b7af840b99425ba856f6c0a65eeb8cf7cb4b67be6f7a0e3114f4b9c89ca63e27",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "video_path": "hospital/hospital__INCLUDE__00514__MVI_3480.mp4",
+      "original_filename": "MVI_3480.MOV",
+      "sha256": "14b3e4edc9b7505d6dd1f90762bbf32c70b07505d40bd47b3b23c63d9226b3f2",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "video_path": "hospital/hospital__INCLUDE__00516__MVI_3482.mp4",
+      "original_filename": "MVI_3482.MOV",
+      "sha256": "8346531524427c50564047d0657d986b7394eba05243a07c6ba8ad5e28ad2043",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "video_path": "hospital/hospital__INCLUDE__00522__MVI_3638.mp4",
+      "original_filename": "MVI_3638.MOV",
+      "sha256": "4b5b79f2acfc43deaa212abb5f4e6107c960ed7d1a276123f683883106230724",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "video_path": "hospital/hospital__INCLUDE__00525__MVI_3641.mp4",
+      "original_filename": "MVI_3641.MOV",
+      "sha256": "6fce465c52ac06db1603a692cec4592cad001cc151ba3e5583750566cd9e7bff",
+      "license": "CC-BY-4.0"
+    }
+  ],
+  "Market": [
+    {
+      "video_path": "market/market__INCLUDE__00526__MVI_3323.mp4",
+      "original_filename": "MVI_3323.MOV",
+      "sha256": "156ae8606e2c93c96413c42733e492aa5be9cf22bd9ba7b57f2225004cf2e9d9",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "video_path": "market/market__INCLUDE__00527__MVI_3324.mp4",
+      "original_filename": "MVI_3324.MOV",
+      "sha256": "920d7c4a2594f12c502fe18beab7be278f7ad86ca8c7cb7250631e042f9fc94a",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "video_path": "market/market__INCLUDE__00529__MVI_3326.mp4",
+      "original_filename": "MVI_3326.MOV",
+      "sha256": "e02c83b88de072c6a1ab00e7af75e30aea1a239099be96816f9f91fa9aead1d0",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "video_path": "market/market__INCLUDE__00534__MVI_3488.mp4",
+      "original_filename": "MVI_3488.MOV",
+      "sha256": "f3895d75e0d3f91cdda3a2edee071ce637de8646a7a2ce2ab758d87aeb1d7c6a",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "video_path": "market/market__INCLUDE__00535__MVI_3489.mp4",
+      "original_filename": "MVI_3489.MOV",
+      "sha256": "2f16494440b8ce919b0d8eb307a41da0fae61736c9525f9e5716d16396bfbddc",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "video_path": "market/market__INCLUDE__00536__MVI_3490.mp4",
+      "original_filename": "MVI_3490.MOV",
+      "sha256": "980c62237f2a8c2edd44bf482925a2d41748d6dc7cb325ca782fb4ce978cf199",
+      "license": "CC-BY-4.0"
+    }
+  ],
+  "Hello": [
+    {
+      "video_path": "hello/hello__INCLUDE__00569__MVI_0032.mp4",
+      "original_filename": "MVI_0032.MOV",
+      "sha256": "9a49b2b62cc3726dfa4c909a78cf9a4e52f1b229801f95a2a9149a3e5896071c",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "video_path": "hello/hello__INCLUDE__00578__MVI_9916.mp4",
+      "original_filename": "MVI_9916.MOV",
+      "sha256": "05034a8a015178239fdec5cfe2eaef1d9812f982333369442d94ccc99e6c2a94",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "video_path": "hello/hello__INCLUDE__00580__MVI_9954.mp4",
+      "original_filename": "MVI_9954.MOV",
+      "sha256": "495feded7769783f13377fa9b496bbde19aa388d33ff7df47ab1fb866139d698",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "video_path": "hello/hello__INCLUDE__00581__MVI_9955.mp4",
+      "original_filename": "MVI_9955.MOV",
+      "sha256": "0503ebd2f6f5ddde626a48c61f37612850928aa5db80e7493a3221f63cca2790",
+      "license": "CC-BY-4.0"
+    }
+  ],
+  "Thank you": [
+    {
+      "video_path": "thank_you/thank_you__INCLUDE__00609__MVI_0007.mp4",
+      "original_filename": "MVI_0007.MOV",
+      "sha256": "1f6a869d72a8a2f714dd87c8763850519b32f2acb5645b69608264ad99e993cb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "video_path": "thank_you/thank_you__INCLUDE__00611__MVI_0058.mp4",
+      "original_filename": "MVI_0058.MOV",
+      "sha256": "2acd0d912ed6b19d265ae0414ce52a5573a76fca42475a4a6f57c58c9af84093",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "video_path": "thank_you/thank_you__INCLUDE__00615__MVI_0061.mp4",
+      "original_filename": "MVI_0061.MOV",
+      "sha256": "23b58ecbae3500623dd49e9de990c58a4526e738995eb17754f00a7f1a6f7bea",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "video_path": "thank_you/thank_you__INCLUDE__00616__MVI_0062.mp4",
+      "original_filename": "MVI_0062.MOV",
+      "sha256": "b533ac35d5a0711f9663c098d51bcf65e1c4388b9572eff7c21ea32ca2afb87b",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "video_path": "thank_you/thank_you__INCLUDE__00617__MVI_0063.mp4",
+      "original_filename": "MVI_0063.MOV",
+      "sha256": "82949bf667a70648e83e838ad6b497b922523a72bdfe6c329d1a52a1670b5e83",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "video_path": "thank_you/thank_you__INCLUDE__00622__MVI_9949.mp4",
+      "original_filename": "MVI_9949.MOV",
+      "sha256": "eb6aff345f7cbad5ceb4d9ab2f58ae36d23685e7f9ec80212d2fab1e4d416500",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "video_path": "thank_you/thank_you__INCLUDE__00626__MVI_9985.mp4",
+      "original_filename": "MVI_9985.MOV",
+      "sha256": "7fe836a63490a820f58c304c1a700dcb77f8dc55f74493c8d82ad5496119679b",
+      "license": "CC-BY-4.0"
+    }
+  ]
+}

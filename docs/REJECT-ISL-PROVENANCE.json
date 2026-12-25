@@ -1,0 +1,121 @@
+{
+  "Accident": [
+    {
+      "signer": "001",
+      "path": "user001/Accident__session232__clip002.h5"
+    },
+    {
+      "signer": "002",
+      "path": "user002/Accident__session109__clip006.h5"
+    },
+    {
+      "signer": "004",
+      "path": "user004/Accident__session142__clip009.h5"
+    },
+    {
+      "signer": "006",
+      "path": "user006/Accident__session336__clip011.h5"
+    }
+  ],
+  "Aeroplane": [
+    {
+      "signer": "001",
+      "path": "user001/Aeroplane__session53__clip014.h5"
+    },
+    {
+      "signer": "002",
+      "path": "user002/Aeroplane__session134__clip023.h5"
+    },
+    {
+      "signer": "004",
+      "path": "user004/Aeroplane__session142__clip015.h5"
+    },
+    {
+      "signer": "006",
+      "path": "user006/Aeroplane__session397__clip027.h5"
+    }
+  ],
+  "Baby": [
+    {
+      "signer": "006",
+      "path": "user006/Baby__session277__clip000.h5"
+    },
+    {
+      "signer": "011",
+      "path": "user011/Baby__session54__clip000.h5"
+    }
+  ],
+  "Banana": [],
+  "Chair": [
+    {
+      "signer": "001",
+      "path": "user001/Chair__session210__clip005.h5"
+    },
+    {
+      "signer": "002",
+      "path": "user002/Chair__session273__clip000.h5"
+    },
+    {
+      "signer": "004",
+      "path": "user004/Chair__session45__clip021.h5"
+    },
+    {
+      "signer": "006",
+      "path": "user006/Chair__session114__clip029.h5"
+    }
+  ],
+  "Dog": [
+    {
+      "signer": "001",
+      "path": "user001/Dog__session196__clip009.h5"
+    },
+    {
+      "signer": "002",
+      "path": "user002/Dog__session195__clip030.h5"
+    },
+    {
+      "signer": "004",
+      "path": "user004/Dog__session63__clip005.h5"
+    },
+    {
+      "signer": "006",
+      "path": "user006/Dog__session69__clip004.h5"
+    }
+  ],
+  "Flower": [
+    {
+      "signer": "001",
+      "path": "user001/Flower__session203__clip009.h5"
+    },
+    {
+      "signer": "002",
+      "path": "user002/Flower__session3__clip006.h5"
+    },
+    {
+      "signer": "004",
+      "path": "user004/Flower__session169__clip005.h5"
+    },
+    {
+      "signer": "006",
+      "path": "user006/Flower__session195__clip001.h5"
+    }
+  ],
+  "Red": [
+    {
+      "signer": "001",
+      "path": "user001/Red__session150__clip007.h5"
+    },
+    {
+      "signer": "002",
+      "path": "user002/Red__session204__clip020.h5"
+    },
+    {
+      "signer": "004",
+      "path": "user004/Red__session119__clip006.h5"
+    },
+    {
+      "signer": "006",
+      "path": "user006/Red__session79__clip024.h5"
+    }
+  ]
+}
